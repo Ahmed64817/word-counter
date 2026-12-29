@@ -1,0 +1,4 @@
+Python is a programming language.
+It is easy to read, and it is used for websites, data and automation.
+
+This file is a small sample so you can try the counter.
